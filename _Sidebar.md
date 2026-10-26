@@ -1,0 +1,6 @@
+- [[Home]]
+- [[Installation]]
+- [[How it works]]
+- [[Choosing a shortcut]]
+- [[Troubleshooting]]
+- [[FAQ]]
