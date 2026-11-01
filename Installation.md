@@ -25,7 +25,15 @@ To get a newer version later:
 uv tool upgrade claude-dictation-anywhere
 ```
 
-Then quit the app from its tray menu and start it again. On Linux, `claude-dictation-anywhere --install-launcher` also adds it to your desktop's app search.
+Then quit the app from its tray menu and start it again.
+
+To start it without a terminal, add it to the app search once:
+
+```bash
+claude-dictation-anywhere --install-launcher
+```
+
+On Linux it then appears in the app search. On macOS this builds `~/Applications/Claude Dictation Anywhere.app`, which Spotlight finds, and which has its own permissions, so allow them once more. The macOS app is new and has not yet been checked on a real Mac.
 
 ## 3. Linux extras
 
@@ -40,7 +48,7 @@ Then quit the app from its tray menu and start it again. On Linux, `claude-dicta
 
 ## 4. macOS extras
 
-Under **System Settings → Privacy & Security**, allow the app that starts `claude-dictation-anywhere` (your terminal) in:
+Under **System Settings → Privacy & Security**, allow the app that starts `claude-dictation-anywhere` (its own app, or your terminal) in:
 
 - **Accessibility**: to type the text;
 - **Input Monitoring**: to see the shortcut;
