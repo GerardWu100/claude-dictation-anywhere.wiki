@@ -19,6 +19,14 @@ claude-dictation-anywhere
 
 The settings page opens in your browser on the first run, and a microphone appears in the tray or menu bar.
 
+To get a newer version later:
+
+```bash
+uv tool upgrade claude-dictation-anywhere
+```
+
+Then quit the app from its tray menu and start it again. On Linux, `claude-dictation-anywhere --install-launcher` also adds it to your desktop's app search.
+
 ## 3. Linux extras
 
 | Need | Why | Arch | Debian / Ubuntu |
@@ -28,15 +36,17 @@ The settings page opens in your browser on the first run, and a microphone appea
 | `wl-clipboard` or `xclip` | copy to the clipboard | `sudo pacman -S wl-clipboard` | `sudo apt install wl-clipboard` |
 | AppIndicator extension (GNOME) | show the tray icon | usually preinstalled | `gnome-shell-extension-appindicator` |
 
-`ydotoold` has to be running (for example `systemctl --user enable --now ydotool`, depending on your distribution).
+`ydotoold` has to be running (for example `systemctl --user enable --now ydotool`, depending on your distribution). The settings page warns if it is not.
 
-## 4. macOS extras (not yet tested)
+## 4. macOS extras
 
 Under **System Settings → Privacy & Security**, allow the app that starts `claude-dictation-anywhere` (your terminal) in:
 
 - **Accessibility**: to type the text;
 - **Input Monitoring**: to see the shortcut;
-- **Microphone**: so Claude Code can record.
+- **Microphone**: so Claude Code can record. The app asks on its first start; until you answer, Claude Code freezes at "keep holding…".
+
+The settings page names the app to turn on and opens the right page in System Settings.
 
 ## 5. Check it
 
@@ -44,4 +54,4 @@ Under **System Settings → Privacy & Security**, allow the app that starts `cla
 claude-dictation-anywhere --test 5
 ```
 
-Speak for 5 seconds. It prints what it heard and types nothing.
+Speak for 5 seconds. It prints what it heard and types nothing. This sends one real dictation.
